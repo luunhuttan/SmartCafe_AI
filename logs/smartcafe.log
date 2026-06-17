@@ -1,0 +1,53 @@
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:04:56.988647Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:05:05.512583Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "User logged in", "username": "admin", "action": "user_login", "@timestamp": "2026-06-17T07:05:05.520135Z", "level": "INFO", "module": "app"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:05:05.642219Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:05:14.703634Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:05:47.564936Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:08:48.419736Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:08:58.066142Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "User logged in", "username": "admin", "action": "user_login", "@timestamp": "2026-06-17T07:08:58.069740Z", "level": "INFO", "module": "app"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:08:58.164895Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Nh\u1eadp kho: 1.0 S\u1eefa t\u01b0\u01a1i (Gi\u00e1: 50000)", "action": "import_inventory", "username": "admin", "item": "S\u1eefa t\u01b0\u01a1i", "category": "\ud83e\uddea Nguy\u00ean li\u1ec7u pha ch\u1ebf", "quantity": 1.0, "cost": 50000, "@timestamp": "2026-06-17T07:09:32.098582Z", "level": "INFO", "module": "1_Quan_ly_kho"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:34:32.246930Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:35:01.374038Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "User logged in", "username": "admin", "action": "user_login", "@timestamp": "2026-06-17T07:35:01.378610Z", "level": "INFO", "module": "app"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:35:01.465583Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:37:39.664914Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:37:45.524378Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "User logged in", "username": "admin", "action": "user_login", "@timestamp": "2026-06-17T07:37:45.528794Z", "level": "INFO", "module": "app"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:37:45.724577Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "AI Nh\u1eadp kho: 1.0 cafe_xay (Gi\u00e1: 30000.0)", "action": "import_inventory_ai", "username": "admin", "item": "cafe_xay", "category": "\ud83d\udce6 Kh\u00e1c", "quantity": 1.0, "cost": 30000.0, "@timestamp": "2026-06-17T07:38:10.658753Z", "level": "INFO", "module": "2_Camera_AI"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:43:32.330074Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:43:41.478334Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "User logged in", "username": "admin", "action": "user_login", "@timestamp": "2026-06-17T07:43:41.483268Z", "level": "INFO", "module": "app"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:43:41.667404Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:43:48.795937Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:44:09.684801Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:44:10.435754Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:44:14.016250Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "User logged in", "username": "admin", "action": "user_login", "@timestamp": "2026-06-17T07:44:14.023651Z", "level": "INFO", "module": "app"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:44:14.095115Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:47:30.642722Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:47:39.796333Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:47:43.193203Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "User logged in", "username": "admin", "action": "user_login", "@timestamp": "2026-06-17T07:47:43.198318Z", "level": "INFO", "module": "app"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:47:43.263194Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:47:46.611303Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:49:06.129749Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:51:25.675567Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:52:00.073668Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:52:07.708032Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:52:10.809409Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "User logged in", "username": "admin", "action": "user_login", "@timestamp": "2026-06-17T07:52:10.814481Z", "level": "INFO", "module": "app"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T07:52:11.068213Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T08:06:52.917796Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T08:07:01.547529Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Failed login attempt (1/3)", "username": "admin", "action": "login_failed", "failed_count": 1, "@timestamp": "2026-06-17T08:07:01.557219Z", "level": "WARNING", "module": "app"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T08:07:04.303832Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Failed login attempt (2/3)", "username": "admin", "action": "login_failed", "failed_count": 2, "@timestamp": "2026-06-17T08:07:04.309643Z", "level": "WARNING", "module": "app"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T08:07:05.647699Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Failed login attempt (3/3)", "username": "admin", "action": "login_failed", "failed_count": 3, "@timestamp": "2026-06-17T08:07:05.652245Z", "level": "WARNING", "module": "app"}
+{"message": "SECURITY ALERT TRIGGERED: <b>\ud83d\udea8 C\u1ea2NH B\u00c1O BRUTE-FORCE</b>\nPh\u00e1t hi\u1ec7n 3 l\u1ea7n \u0111\u0103ng nh\u1eadp sai li\u00ean ti\u1ebfp!\n<b>User:</b> admin\n<b>Th\u1eddi gian:</b> 2026-06-17 15:07:05", "action": "security_alert_sent", "@timestamp": "2026-06-17T08:07:05.652917Z", "level": "ERROR", "module": "alerting", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T08:07:05.925938Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T08:08:08.915338Z", "level": "INFO", "module": "app", "username": "system"}
