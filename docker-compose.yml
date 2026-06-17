@@ -44,7 +44,8 @@ services:
 
 volumes:
   esdata:
-    driver: local
+    name: smartcafe_esdata
+    external: true
 
 networks:
   elk-network:

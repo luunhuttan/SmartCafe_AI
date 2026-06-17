@@ -51,3 +51,7 @@
 {"message": "SECURITY ALERT TRIGGERED: <b>\ud83d\udea8 C\u1ea2NH B\u00c1O BRUTE-FORCE</b>\nPh\u00e1t hi\u1ec7n 3 l\u1ea7n \u0111\u0103ng nh\u1eadp sai li\u00ean ti\u1ebfp!\n<b>User:</b> admin\n<b>Th\u1eddi gian:</b> 2026-06-17 15:07:05", "action": "security_alert_sent", "@timestamp": "2026-06-17T08:07:05.652917Z", "level": "ERROR", "module": "alerting", "username": "system"}
 {"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T08:07:05.925938Z", "level": "INFO", "module": "app", "username": "system"}
 {"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T08:08:08.915338Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T08:23:05.954300Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T08:23:13.760806Z", "level": "INFO", "module": "app", "username": "system"}
+{"message": "User logged in successfully", "username": "admin", "action": "user_login", "@timestamp": "2026-06-17T08:23:13.765416Z", "level": "INFO", "module": "app"}
+{"message": "Database checked/initialized successfully", "action": "system_startup", "@timestamp": "2026-06-17T08:23:13.827792Z", "level": "INFO", "module": "app", "username": "system"}
